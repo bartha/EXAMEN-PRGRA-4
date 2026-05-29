@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start PHP Server",
+            "type": "shell",
+            "command": "php -S 127.0.0.1:8000",
+            "isBackground": true,
+            "problemMatcher": {
+                "pattern": [
+                    {
+                        "regexp": ".",
+                        "file": 1,
+                        "location": 2,
+                        "message": 3
+                    }
+                ],
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "^.*Development Server.*started",
+                    "endsPattern": "^.*Development Server.*started"
+                }
+            },
+            "presentation": {
+                "reveal": "always"
+            }
+        }
+    ]
+}
